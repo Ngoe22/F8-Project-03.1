@@ -816,7 +816,7 @@ body {
     right: 5%;
     width: 450px;
     height: 440px;
-    background-image: url(/assets/img/process1.png);
+    background-image: url(../../assets/img/process1.png);
     background-repeat: no-repeat;
     /*  */
     opacity: 0;
